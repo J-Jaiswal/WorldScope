@@ -1,0 +1,21 @@
+{
+  "name": "worldscope",
+  "version": "1.0.0",
+  "description": "Mobile-first personal news aggregator powered by RSS, Express, and MongoDB Atlas.",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "collect": "node collect.js",
+    "verify:feeds": "node scripts/verify-feeds.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongodb": "^7.10.1",
+    "rss-parser": "^3.13.0"
+  }
+}
