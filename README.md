@@ -123,8 +123,4 @@ Because WorldScope never deletes old stories automatically, back up your Atlas d
   (`backups/` and `*.archive.gz` are in `.gitignore` so backups are never committed.)
 - **Atlas automated backups:** Free M0 clusters do not include scheduled cloud snapshots. Upgrade to **M2/M5/M10+** if you want automated Atlas Cloud Backups, or schedule a monthly `mongodump` job to encrypted object storage.
 
-## Security Notes
 
-- Never commit `.env` or hardcode `MONGODB_URI`.
-- Feed content is treated strictly as untrusted data: HTML is stripped, descriptions are capped at 200 characters, only `http`/`https` links are kept, and all text is HTML-escaped on render.
-- Full article bodies are never stored or copied.
